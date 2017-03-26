@@ -16,5 +16,5 @@ It is up to you as the owner to not overwrite your own changes you may have done
 
 I personally host the Official server for the pack. I will always run the server with Sponge. Running a public serve without some plugins is not a smart move if you want to save on headaches. This pack is always guaranteed to run alongside Sponge. 
 
-
+We recommend 3-4 hour restarts to your server to keep performance at its best. Backups are of course always smart to have. We offer no backup mod that is on you to either add yourself, rely on your server hosts backup methods, or write your own scripts. Click here to see the scripts I use on my machine. 
 
