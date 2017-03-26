@@ -14,8 +14,8 @@ Next click 'Open Folder' On the ATLauncher. Open the Servers folder. Open the la
 
 Personally I move all server side mods I have added to my desktop server instance mentioned above, run the server locally, close it, and then move all the folders over to my server machine.
 
-_Note: Configs, Mods, and, Scripts change during an update and all will be noted in the changelogs. It is up to you _
-_as the owner to not overwrite your own changes you may have done to configs and scripts._
+_Note: Configs, Mods, and, Scripts change during an update and all will be noted in the changelogs. 
+It is up to you as the owner to not overwrite your own changes you may have done to configs and scripts._
 
 
 
