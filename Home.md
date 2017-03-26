@@ -5,7 +5,7 @@ Mech & Magic 1.10.2 brings together mods in such a way to balance out your exper
 # Bugs/Issues
 If you wish to bring up any bugs or Issues you are having with the pack, Please do so right here in the GitHub under the "issues" tab at the top.
 # List of useful Links
-* [List of mods](lolol.com/pfft)
+* [List of mods](https://github.com/Y0ungSandwich/Mech-and-Magic/wiki/Mod-List)
 * [Discord](http://anothermcsite.com/discord/)
 * Twitch
 * [Donate](http://anothermcsite.com/donate/)
