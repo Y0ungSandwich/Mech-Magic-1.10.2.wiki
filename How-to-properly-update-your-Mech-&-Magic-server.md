@@ -14,7 +14,7 @@ Personally I move all server side mods I have added to my desktop server instanc
 _Note: Configs, Mods, and, Scripts change during an update and all will be noted in the changelogs. 
 It is up to you as the owner to not overwrite your own changes you may have done to configs and scripts._
 
-I personally host the Official server for the pack. I will always run the server with Sponge. Running a public serve without some plugins is not a smart move if you want to save on headaches. This pack is always guaranteed to run alongside Sponge. 
+I personally host the Official server for the pack. I will always run the server with Sponge. Running a public server without some plugins is not a smart move if you want to save on headaches. This pack is always guaranteed to run alongside Sponge. 
 
-We recommend 3-4 hour restarts to your server to keep performance at its best. Backups are of course always smart to have. We offer no backup mod that is on you to either add yourself, rely on your server hosts backup methods, or write your own scripts. Click here to see the scripts I use on my machine. 
+We recommend 3-4 hour restarts to your server to keep performance at its best. Backups are of course always smart to have. We offer no backup mod that is on you to either add yourself, rely on your server hosts backup methods, or write your own scripts. [Click here to see our server scripts.](https://github.com/Y0ungSandwich/Mech-and-Magic/blob/master/Server%20Scripts) 
 
